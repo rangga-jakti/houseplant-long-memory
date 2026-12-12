@@ -8,7 +8,7 @@ Entry for the [make.fun bounty](https://make.fun/bounty/u-namduong-dev1809-the-h
 
 ## The entry (109 characters)
 
-> No rush. I will just keep photosynthesizing your apologies while my leaves file their resignation one by one.
+> Mist me all you like. I still remember the nine days in August, and I am saving my yellowest leaf for your mother-in-law's visit.
 
 Why it fits the judge's brief, in the brief's own order:
 
